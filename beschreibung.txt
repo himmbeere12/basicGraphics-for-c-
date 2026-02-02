@@ -1,0 +1,25 @@
+# basicGraphics.hpp [by Paul Schneider]
+Eine minimalistische Single-Header Grafik-Bibliothek für Windows, die direkt auf der GDI (Graphics Device Interface) aufbaut. Entwickelt für maximale Portabilität ohne externe Abhängigkeiten.
+
+## 🚀 Features
+- **Zero Dependencies**: Benötigt nur `windows.h`. Keine Installation von DLLs oder Frameworks nötig.
+- **Double Buffering**: Flüssiges Rendering ohne Flackern.
+- **Collision System**: Integrierte AABB-Kollisionslogik mit Game-State-Handling (`hit_false`).
+- **Performance Tools**: Eingebaute Echtzeit-FPS-Anzeige mit nur einem Befehl.
+- **Striktes C++**: Modernes Namespace-Design zur Vermeidung von Namenskonflikten.
+
+## 🛠️ Funktionen
+| Funktion | Beschreibung |
+| :--- | :--- |
+| `Init()` | Erstellt das Fenster und initialisiert den Grafik-Buffer. |
+| `DrawRect()` | Zeichnet gefüllte Rechtecke und registriert sie für die Physik. |
+| `CheckCollision()` | Prüft Kollisionen zwischen Spieler und Welt-Objekten. |
+| `RenderWindow()` | Schickt den Buffer an den Monitor und leert ihn für den nächsten Frame. |
+| `ShowFPS()` | Berechnet und zeigt die aktuelle Bildrate an. |
+
+## 📦 Installation & Kompilierung
+Kopiere einfach die `basicGraphics.hpp` in dein Projektverzeichnis.
+
+Kompiliere mit MinGW/g++:
+```bash
+g++ main.cpp -o game.exe -lgdi32

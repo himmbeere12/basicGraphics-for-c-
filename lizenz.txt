@@ -1,0 +1,10 @@
+Copyright (c) 2026 [Paul Schneider]
+
+Hiermit wird unentgeltlich jeder Person, die eine Kopie dieser Software und der 
+zugehörigen Dokumentationsdateien (die "Software") erhält, die Erlaubnis erteilt, 
+sie uneingeschränkt zu nutzen, inklusive der Rechte zur Nutzung, Vervielfältigung, 
+Änderung, Zusammenführung, Veröffentlichung und zum Verkauf.
+
+DIE SOFTWARE WIRD OHNE JEDE GEWÄHRLEISTUNG BEREITGESTELLT. DIE AUTOREN ODER 
+COPYRIGHTINHABER SIND IN KEINEM FALL HAFTBAR FÜR ANSPRÜCHE, SCHÄDEN ODER ANDERE 
+HAFTUNGSGRÜNDE.
